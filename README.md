@@ -46,4 +46,4 @@ Contributions, bug reports and suggestions are welcome.
 
 License
 
-See the "MIT-License" (LICENSE) file for licensing information.
+See the [MIT-License](LICENSE) file for licensing information.
