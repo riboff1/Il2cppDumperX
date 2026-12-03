@@ -30,7 +30,10 @@ Coming soon.
 
 Compatibility
 
-Compatibility depends on the Android version, Unity version, application architecture and protection mechanisms.
+- Compatibility depends on the Android version, Unity version, application architecture and protection mechanisms.
+- Architecture: ARM64 (64-bit) Only
+- Game Type: Unity IL2CPP
+
 
 Disclaimer
 
