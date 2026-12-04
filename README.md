@@ -32,7 +32,7 @@ Il2cppDumperX is a runtime IL2CPP dumping tool designed for Android. It allows u
 
 📥 Installation
 - [Gspace.apk](apks/Gspace.apk)
-- [Virtual Mod](apks/VirtualMod.apk) 
+- [Virtual Mod](apks/VirtualMOD.apk) 
 1. Download both APK files.
 2. Install both APKs on your device.
 3. Open the application named GSpace.
