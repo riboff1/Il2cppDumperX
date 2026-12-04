@@ -84,6 +84,6 @@ Special thanks to the open-source community for their contributions.
 
 📄 License
 
-Il2cppDumperX is distributed under the "MIT License" (LICENSE).
+Il2cppDumperX is distributed under the [MIT License](LICENSE).
 
 This project incorporates portions of third-party open-source software. Their respective copyright notices and license terms are preserved.
