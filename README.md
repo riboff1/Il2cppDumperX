@@ -1,10 +1,10 @@
-Il2cppDumperX
-
-Runtime IL2CPP Dumper for Android — No Root Required
-
 <p align="center">
   <img src="assets/banner.png" width="100%" alt="Il2cppDumperX Banner">
 </p>
+
+Il2cppDumperX
+
+Runtime IL2CPP Dumper for Android — No Root Required
 
 Il2cppDumperX is a runtime IL2CPP dumping tool designed for Android, allowing users to retrieve IL2CPP metadata and generate dump information from supported Unity applications without requiring root access.
 
